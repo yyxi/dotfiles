@@ -100,7 +100,7 @@
 
 [url "git@github.com:"]
   insteadOf = "gh:"
-  insteadOf = "git://github.com"
+  insteadOf = "git://github.com/"
   pushInsteadOf = "git://github.com/"
   pushInsteadOf = "github:"
   pushInsteadOf = "https://github.com/"
