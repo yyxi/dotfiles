@@ -518,8 +518,8 @@ TOOL_CONFIGS = {
         "checksum": {"asset_name": "k6-v{version}-checksums.txt"},
     },
     "harper": {
-        "tag": "v3.0.0",
-        "commit": "dd536c3009d8f4f8e8e28841fe3115dc944d67bb",
+        "tag": "v3.4.0",
+        "commit": "4550b4729f43b331cd24b0ec60d487e739a3b35e",
         "repository": "Automattic/harper",
         "assets": {
             "linux_amd64": "harper-cli-x86_64-unknown-linux-musl.tar.gz",
@@ -538,8 +538,8 @@ TOOL_CONFIGS = {
         "missing_checksum_exception": "upstream release does not publish a checksum manifest for this asset",
     },
     "harper-ls": {
-        "tag": "v3.0.0",
-        "commit": "dd536c3009d8f4f8e8e28841fe3115dc944d67bb",
+        "tag": "v3.4.0",
+        "commit": "4550b4729f43b331cd24b0ec60d487e739a3b35e",
         "repository": "Automattic/harper",
         "assets": {
             "linux_amd64": "harper-ls-x86_64-unknown-linux-musl.tar.gz",
